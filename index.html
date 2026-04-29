@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRF - Produksi Film</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navigation - header-->
+<header>
+    <nav>
+        <div class="logo">
+            <img src="logo-skensa.png" alt="Logo PRF">
+            <h1>PRF</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#program">Program</a></li>
+            <li><a href="#management">Management</a></li>
+            <li><a href="#sarana">Sarana</a></li>
+            <li><a href="#karir">Karir</a></li> 
+        </ul>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>PRODUKSI <br> FILM (PRF)</h1>
+        <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">Contact Us</a> 
+            <a href="#tentang" class="btn btn-outline">Selengkapnya</a> </div>
+    </div>
+    <div class="hero-image">
+        <img src="img1.jpg" alt="Produksi Film">
+    </div>
+</section>
+
+<!--about Section-->
+<section id="tentang" class="about">
+    <h2>Apa itu PRF?</h2>
+    <div class="container-about">
+        <p>
+            Jurusan Perfilman (PRF) mempelajari proses pembuatan karya audio-visual, mulai dari penyusunan ide cerita, persiapan produksi, pengambilan gambar dan suara, hingga penyuntingan hasil akhir. Siswa dibekali keterampilan teknis seperti pengoperasian kamera, perekaman audio, manajemen produksi, serta editing visual dan audio. Dalam praktiknya, digunakan alat khusus seperti kamera sinema, zoom recorder, boom mic, dan clapperboard. Peluang kerja lulusan PRF cukup luas, antara lain menjadi kameramen, audio recordist, operator switcher di stasiun TV, atau content creator di bidang digital marketing. Tantangan utamanya adalah menciptakan karya yang orisinal dan menarik di tengah persaingan film yang semakin berkembang. Pesan yang diberikan adalah tetap berkarya, tidak cepat puas, dan terus mengembangkan kreativitas agar hasil karya semakin baik.
+        </p>
+    </div>
+</section>
+
+<section id = "album" class="album">
+    <h2>Album PRF</h2>
+    <div class="container-album">
+        <div class="album-grid">
+            <div class="album-item">
+                <img src="album1.jpg" alt="Kegiatan 1">
+            </div>
+            <div class="album-item">
+                <img src="album2.jpg" alt="Kegiatan 2">
+            </div>
+            <div class="album-item">
+                <img src="album3.jpg" alt="Kegiatan 3">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--Program Section-->
+<section id="program" class="program">
+<h2 class="section-title">Apa yang dipelajari siswa PRF</h2>
+<div class="container-program">
+    <div class="program-grid">
+        
+        <div class="card">
+            <div class="card-content">
+                <i class="fa-solid fa-podcast"></i>
+                <h3>Penyiaran</h3>
+                <p>Mempelajari cara membuat dan menyiarkan program audio-visual.</p>
+            </div>
+            <div class="pill-container">
+                <span class="pill" onclick="showDesc('podcast')">Podcast</span>
+                <span class="pill" onclick="showDesc('liputan')">Liputan</span>
+                <span class="pill" onclick="showDesc('talkshow')">Talkshow</span>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-content">
+                <i class="fa-solid fa-clapperboard"></i>
+                <h3>Perfilman</h3>
+                <p>Mempelajari proses produksi film dari awal sampai akhir.</p>
+            </div>
+            <div class="pill-container">
+                <span class="pill" onclick="showDesc('film-pendek')">Film Pendek</span>
+                <span class="pill" onclick="showDesc('dokumenter')">Dokumenter</span>
+                <span class="pill" onclick="showDesc('video-klip')">Video Klip</span>
+                <span class="pill" onclick="showDesc('sinematografi')">Sinematografi</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="desc-overlay" class="overlay" onclick="hideDesc()">
+    <div class="desc-card" onclick="event.stopPropagation()">
+        <span class="close-btn" onclick="hideDesc()">&times;</span>
+        <h4 id="desc-title">Judul Materi</h4>
+        <p id="desc-text">Deskripsi akan muncul di sini...</p>
+    </div>
+</div>
+</section>
+
+<!--Management Section-->
+<section id="management" class="management">
+    <div class="container">
+        <h2>Manajemen Pembuatan Film</h2>
+        <p class="subtitle">Manajemen pembuatan film adalah proses mengatur seluruh kegiatan dalam produksi film agar berjalan terencana, efisien, tepat waktu, dan sesuai anggaran. Manajemen ini mengoordinasikan tim kreatif dan tim teknis dari tahap ide hingga distribusi.</p>
+        
+        <div class="steps-grid">
+            <div class="step-card">
+                <div class="step-header">
+                    <span class="step-num">01</span>
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+                <h3>Development</h3>
+                <p>Tahap awal pencarian ide, penulisan naskah awal, dan perencanaan finansial produksi.</p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-header">
+                    <span class="step-num">02</span>
+                    <i class="fas fa-clipboard-list"></i>
+                </div>
+                <h3>Pra Produksi</h3>
+                <p>Persiapan teknis: casting, mencari lokasi, pembentukan tim, dan pembuatan storyboard.</p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-header">
+                    <span class="step-num">03</span>
+                    <i class="fas fa-clapperboard"></i>
+                </div>
+                <h3>Produksi</h3>
+                <p>Eksekusi lapangan atau proses pengambilan gambar (shooting) berdasarkan naskah.</p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-header">
+                    <span class="step-num">04</span>
+                    <i class="fas fa-clapperboard"></i>
+                </div>
+                <h3>Pasca Produksi</h3>
+                <p>Proses editing, penataan suara, efek visual, hingga film siap didistribusikan.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--Sarana Section-->
+<section id="sarana" class="sarana">
+<h2>Alat yang dibutuhkan siswa PRF</h2>
+<div class="container">
+    <div class="tools-grid">
+        <div class="tool-item">
+            <div class="tool-image">
+                <img src="assets/kamera-cinema.jpg" alt="Kamera Cinema">
+            </div>
+            <div class="tool-content">
+                <h4>Kamera Cinema</h4>
+                <p>Sony PXW & Sony PG30</p>
+            </div>
+        </div>
+        <div class="tool-item">
+            <div class="tool-image">
+                <img src="assets/recorder-audio.jpg" alt="Recorder Audio">
+            </div>
+            <div class="tool-content">
+                <h4>Recorder Audio</h4>
+                <p>Zoom Recorder</p>
+            </div>
+        </div>
+        <div class="tool-item">
+            <div class="tool-image">
+                <img src="assets/boom-mic.jpg" alt="Boom Mic">
+            </div>
+            <div class="tool-content">
+                <h4>Boom Mic</h4>
+                <p>Shotgun Microphone</p>
+            </div>
+        </div>
+        <div class="tool-item">
+            <div class="tool-image">
+                <img src="assets/clapperboard.jpg" alt="Clapperboard">
+            </div>
+            <div class="tool-content">
+                <h4>Clapperboard</h4>
+                <p>Acrylic Production Slate</p>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<!--Career Section-->
+<section id="karir" class="career">
+        <h2>Jalan Menuju Sukses di Industri Film</h2>
+        <div class="container">
+            <div class="career-grid">
+    
+    <div class="career-card" style="background-image: url('assets/konten-kreator.jpg');">
+        <div class="career-info">
+            <h3>Konten Creator</h3>
+            <p>Bertugas menciptakan ide kreatif dalam bentuk digital.</p>
+        </div>
+    </div>
+
+    <div class="career-card" style="background-image: url('assets/kameramen.jpg');">
+        <div class="career-info">
+            <h3>Kameramen</h3>
+            <p>Bertugas mengoperasikan kamera saat proses syuting.</p>
+        </div>
+    </div>
+
+    <div class="career-card" style="background-image: url('assets/audio-recordist.jpg');">
+        <div class="career-info">
+            <h3>Audio Recordist</h3>
+            <p>Menangkap dan mengelola kualitas suara di lapangan.</p>
+        </div>
+    </div>
+
+    <div class="career-card" style="background-image: url('assets/operator.jpg');">
+        <div class="career-info">
+            <h3>Operator Switcher</h3>
+            <p>Mengatur perpindahan antar sudut kamera secara live.</p>
+        </div>
+    </div>
+
+</div>
+</div>
+</section>
+
+<section id="komentar" class="feedback">
+    <div class="container">
+        <h2>Berikan Komentar & Rating</h2>
+        <p class="feedback-subtitle">Bagikan pengalaman dan nilai kamu untuk program PRF agar kami bisa terus berkembang.</p>
+        <div class="feedback-card">
+            <div class="feedback-header">
+                <div>
+                    <h3>Tinggalkan Ulasanmu</h3>
+                    <p>Pilih bintang dan tulis komentar singkat tentang pengalamanmu di PRF.</p>
+                </div>
+                <div class="rating-stars">
+                    <input type="radio" name="rating" id="star5" value="5">
+                    <label for="star5" title="Sangat Baik"><i class="fas fa-star"></i></label>
+                    <input type="radio" name="rating" id="star4" value="4">
+                    <label for="star4" title="Baik"><i class="fas fa-star"></i></label>
+                    <input type="radio" name="rating" id="star3" value="3">
+                    <label for="star3" title="Cukup"><i class="fas fa-star"></i></label>
+                    <input type="radio" name="rating" id="star2" value="2">
+                    <label for="star2" title="Kurang"><i class="fas fa-star"></i></label>
+                    <input type="radio" name="rating" id="star1" value="1">
+                    <label for="star1" title="Tidak Puas"><i class="fas fa-star"></i></label>
+                </div>
+            </div>
+            <textarea id="comment-text" placeholder="Tulis komentar kamu di sini..." rows="5"></textarea>
+            <button id="submit-comment" class="btn btn-primary">Kirim Komentar</button>
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer Section -->
+<footer>
+  <div class="footer-container">
+
+    <!-- Brand -->
+    <div class="footer-brand">
+      <h3>PRF</h3>
+      <p>
+        Pusat keunggulan pendidikan perfilman dan penyiaran yang mencetak 
+        talenta kreatif masa depan untuk industri global.
+      </p>
+      <button onclick="sharePage()" class="btn-share">
+        <i class="fa-solid fa-share-nodes"></i>
+      </button>
+    </div>
+
+    <!-- Menu -->
+    <div class="footer-menu">
+      <h3>Menu</h3>
+      <ul>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#program">Program</a></li>
+        <li><a href="#management">Management</a></li>
+        <li><a href="#sarana">Sarana</a></li>
+        <li><a href="#karir">Karir</a></li>
+      </ul>
+    </div>
+
+    <!-- Social -->
+    <div class="footer-social">
+      <h3>Follow Us</h3>
+      <p><i class="fab fa-instagram"></i> @brofiseknsa</p>
+      <p><i class="fab fa-instagram"></i> @smkn1denpasar</p>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="copyright">
+    <p>&copy; 2025 Kelompok 11. Semua hak cipta dilindungi.</p>
+  </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
